@@ -32,20 +32,6 @@ This project is unofficial and is not affiliated with Google or Gemini Code Assi
     └── review-categories.md
 ```
 
-## Upload Through GitHub UI
-
-1. Open `https://github.com/dkstm95/gemini-style-review`.
-2. Click `Add file` -> `Upload files`.
-3. Upload the contents of this folder, preserving the folder structure:
-   - `README.md`
-   - `SKILL.md`
-   - `agents/gemini-style-reviewer.md`
-   - `references/comment-template.md`
-   - `references/review-categories.md`
-4. Commit the upload in GitHub.
-
-If GitHub's upload UI does not preserve nested folders in your browser, create the folders manually through `Add file` -> `Create new file` using paths like `agents/gemini-style-reviewer.md`, then paste the file content.
-
 ## Usage
 
 Use the skill in a local repository that has a GitHub pull request and an authenticated GitHub CLI session.
@@ -107,15 +93,3 @@ The source skill was originally authored for a Claude Code-compatible plugin/ski
 - Does not mutate remote PR state.
 - Does not edit local files unless the apply flow is explicitly requested.
 - Requires review comments to target modified PR lines and include concrete suggestions.
-
-## Files To Copy
-
-For convenience, the complete upload set is:
-
-```text
-README.md
-SKILL.md
-agents/gemini-style-reviewer.md
-references/comment-template.md
-references/review-categories.md
-```
